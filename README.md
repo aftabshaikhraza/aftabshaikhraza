@@ -1,5 +1,5 @@
 👋 Hi, I’m **Aftab Shaikh** (@aftabshaikhraza)  
-🎓 M.S. in Artificial Intelligence | B.E. in Computer Engineering 
+🎓 M.S. in Artificial Intelligence | B.E. in Computer Engineering
 💡 Interested in Machine Learning, AI, Data Science, and Software Engineering  
 🚀 Passionate about building projects, solving problems, and learning every day  
 
